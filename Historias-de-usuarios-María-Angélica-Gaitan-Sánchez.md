@@ -7,6 +7,7 @@
 |                         | Cuando no se escribe un correo electrónico y se elige el botón aceptar, el sistema muestra un mensaje de error que indica que el campo de correo electrónico está vacío. |
 | Mockups                 | [Recuperar contraseña](![](https://github.com/mgaitans/MiProyecto/blob/master/images/recuperaclave.jpg)) | 
 | Autor                   | Ricardo Calle Archila          | 
+|| ![](https://github.com/mgaitans/MiProyecto/blob/master/modelo%20conceptual.png)|
 
 
 
