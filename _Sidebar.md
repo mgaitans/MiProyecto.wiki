@@ -2,3 +2,11 @@
 * Modelo conceptual María Angelica Gaitan Sánchez
 * Modelo conceptual Javier Vargas
 -----------
+#### Modelo Conceptual
+* Historias de usuarios María Angelica Gaitan Sánchez
+* Historias de usuarios Javier Vargas
+* Listado de historias de usuario
+-----------
+#### Diseño UML de la solución
+-----------
+#### Glosario
