@@ -1,6 +1,6 @@
 #### Proyecto Ordéname
 #### integrantes
-|Nombre
+|Nombre                        |Correo                    |
 |------------------------------|--------------------------|
 |Maria Angelica Gaitan Sanchez |m.gaitans@uniandes.edu.co |
 |Ricardo Calle A               |r.cuerrara@uniandes.edu.co|
