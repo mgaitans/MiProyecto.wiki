@@ -1,5 +1,6 @@
 #### Modelo conceptual María Angelica Gaitan Sánchez
-![modelo conceptual](https://github.com/mgaitans/MiProyecto/images/modelo conceptual.png)
+
+![modelo conceptual](https://github.com/mgaitans/MiProyecto/blob/master/images/modelo%20conceptual.png)
 ### Glosario de conceptos de términos del modelo.
 
 | Concepto| Descripción| Observaciones|
