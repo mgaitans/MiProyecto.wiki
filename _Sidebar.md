@@ -8,5 +8,7 @@
 * Listado de historias de usuario
 -----------
 #### Diseño UML de la solución
+* Diseño UML de la solución
 -----------
 #### Glosario
+* Glosario
