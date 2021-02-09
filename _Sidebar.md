@@ -7,7 +7,7 @@
 * Historias de usuarios Javier Vargas
 * Listado de historias de usuario
 -----------
-#### Diseño UML de la solución
+#### Diseño
 * Diseño UML de la solución
 -----------
 #### Glosario
