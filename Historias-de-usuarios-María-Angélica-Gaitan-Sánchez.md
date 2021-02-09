@@ -1,4 +1,5 @@
-![](https://github.com/mgaitans/MiProyecto/blob/master/modelo%20conceptual.png)
+
+![modelo conceptual](https://github.com/mgaitans/MiProyecto/blob/master/images/modelo%20conceptual.png)
 
 | Identificador           | HU001                          | 
 |-------------------------|--------------------------------| 
