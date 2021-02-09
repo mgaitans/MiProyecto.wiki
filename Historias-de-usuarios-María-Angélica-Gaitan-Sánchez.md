@@ -1,15 +1,31 @@
-## Listado de historias de usuario 
+| Identificador           | HU001                          | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Recuperar contraseña           | 
+| Descripción             | Como paciente quiero recuperar mi contraseña con mi correo electrónico para ingresar de nuevo al sistema cuando haya olvidado mi contraseña. | 
+| Criterios de aceptación | Cuando se escribe un correo electrónico y se elige el botón aceptar, el sistema valida si el correo se encuentra registrado, y dado el caso, envía un mensaje al correo electrónico escrito con una nueva contraseña de ingreso y muestra por pantalla un mensaje de envío de correo exitoso.  | 
+|                         | Cuando se escribe un correo electrónico y se elige el botón aceptar, el sistema valida si el correo se encuentra registrado, y si no lo está, muestra por pantalla  un mensaje de envío de correo exitoso. |
+|                         | Cuando no se escribe un correo electrónico y se elige el botón aceptar, el sistema muestra un mensaje de error que indica que el campo de correo electrónico está vacío. |
+| Mockups                 | [Recuperar contraseña](https://github.com/TiCSw/docs/images/ recuperarContraseña.png "Recuperar contraseña") | 
+| Autor                   | Ricardo Calle Archila          | 
 
-| Identificador  | Nombre               | Descripción     | Responsable      | 
-|----------------|----------------------|-----------------|------------------|
-| [HU000](HU000) | Ingresar al sistema  | Como administrador quiero ingresar al sistema con un usuario y contraseña para ingresar al panel de control principal | María Angélica Gaitan Sánchez| 
-| [HU001](HU001) | Recuperar contraseña | Como paciente me gustaría recuperar mi contraseña con el fin ingresar de nuevo al sistema cuando haya olvidado mi contraseña | María Angélica Gaitan Sánchez | 
+
 
 
 ### Revisión
-| Criterio      | Comentario                                        | Realizado por         |
-|---------------|---------------------------------------------------|-----------------------|
-| Forma         | La HU001 no tiene la forma adecuada porque (...)  | Ricardo Calle Archila |
-| Completo      | El listado no es completo porque (...)            | Ricardo Calle Archila |
-| Consistente   | El listado no es consistente porque (...)         | Ricardo Calle Archila |
-| Independiente | Las historias de usuario son independientes (...) | Ricardo Calle Archila |
+| Criterio      | Comentario                                | Realizado por    |
+|---------------|-------------------------------------------|------------------|
+| Completo      | La historia no está completa porque (...) | Juan Pablo Reyes |
+| Consistente   | La historia es consistente porque (...)   | Juan Pablo Reyes |
+| Negociable    | La historia es imprescindible, se (...)   | Juan Pablo Reyes |
+| Valiosa       | La historia no es valiosa porque (...)    | Juan Pablo Reyes |
+| Estimable     | La historia se puede estimar porque (...) | Juan Pablo Reyes |
+| Pequeña       | La historia tiene un tamaño que (...)     | Juan Pablo Reyes |
+| Comprobable   | La historia no es comprobable (...)       | Juan Pablo Reyes |
+
+
+
+
+
+
+
+
