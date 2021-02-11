@@ -1,7 +1,6 @@
-#### Proyecto Ordéname
-#### integrantes
+#### Proyecto cuentas claras
+#### Integrantes
 |Nombre                        |Correo                     |
 |------------------------------|---------------------------|
 |Maria Angelica Gaitan Sanchez |m.gaitans@uniandes.edu.co  |
-|Javier Vargas                 |ja.vargasl1@uniandes.edu.co|
 
